@@ -1,19 +1,19 @@
 ### Note: 
 **This will work together with Paraglider Dashboard Version 1.8.0 which is not yet released!**
 <h3>BlueFlyVario adapter for Paraglider Dashboard</h3>
-This app provides a service to connect the <a href="http://www.blueflyvario.com/">BlueFlyVario</a> 
- (the BT version) with the <a href="market://details?id=com.eb.ohrh.parawind.free">Paraglider Dashboard App.</a> 
-</br>If a BlueFlyVario is connected via bluetooth, the variometer of Paraglider Dashboard will 
+This app provides a service to connect the [BlueFlyVario](http://www.blueflyvario.com/) 
+ (the BT version) with the [Paraglider Dashboard App](https://play.google.com/store/apps/details?id=com.eb.ohrh.parawind.free).   
+If a BlueFlyVario is connected via bluetooth, the variometer of Paraglider Dashboard will 
 show the rate of descent or climb based on atmospheric pressure rather than on GPS data.
 <h3>Connection Setup</h3>
-</p>Select the BlueFlyVario device and pair it with your smartphone if not yet done.
+</p>Select the BlueFlyVario device nd pair it with your smartphone if not yet done.
 The app will try to connect and will show the current atmospheric pressure and 
 the battery value in case of successful connection.
 </br>That's all. This app is only needed once, for selecting the BFV device.
 After that Paraglider Dashboard will automatically connect to the BlueFlyVario.
 <h3>Hardware setup</h3>
 </p>This app does not support hardware configuration of the BlueFlyVario.
-Use the <a href="market://details?id=com.bfv">BlueFlyVario App</a> for changing hardware settings.
+Use the [BlueFlyVario App](https://play.google.com/store/apps/details?id=com.bfv) for changing hardware settings.
 You must disconnect the BFV from this app or close it before connecting to the BlueFlyVario app.
 <h3>Why a separate app</h3>
 You may ask, why this function is not build-in directly into Paraglider Dashboard.
