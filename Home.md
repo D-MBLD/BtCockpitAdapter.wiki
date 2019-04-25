@@ -1,6 +1,3 @@
-### Note: 
-**This will work together with Paraglider Dashboard Version 1.8.0 which is not yet released!**
-<h3>Bluetooth Vario adapter for Paraglider Dashboard</h3>
 This app provides a service to connect external bluetooth varios with the [Paraglider Dashboard App](https://play.google.com/store/apps/details?id=com.eb.ohrh.parawind.free).   
 If an external vario device is connected via bluetooth, the variometer of Paraglider Dashboard will 
 show the rate of descent or climb based on atmospheric pressure rather than on GPS data.
